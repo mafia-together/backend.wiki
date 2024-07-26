@@ -62,20 +62,3 @@ terraform destroy # 모든 상태를 파괴(삭제)합니다.
 # 명명 규칙
 
 https://www.terraform-best-practices.com/naming
-
-# 디렉토리 구조
-
-```
-terraform
-├── environments
-│   ├── database
-│   ├── global
-│   └── service
-├── modules
-│   ├── sg
-│   ├── vpc
-```
-
-https://www.terraform-best-practices.com/v/ko/examples/terraform/medium-size-infrastructure
-https://rampart81.github.io/post/terraform-directory-structure/
-https://helloworld.kurly.com/blog/terraform-adventure/
